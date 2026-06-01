@@ -1,2 +1,3 @@
-# gh900-practice
-GH-900学習用
+# GH-900 Practice
+
+GitHub Foundations 学習用リポジトリ
